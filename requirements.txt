@@ -1,0 +1,20 @@
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+opencv-python-headless==5.0.0.93
+matplotlib==3.11.1
+
+# DICOM decoding (pydicom loads the codec plugins at runtime)
+pydicom==3.0.2
+pylibjpeg
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
+python-gdcm
+
+torch==2.13.0
+torchvision==0.28.0
+timm==1.0.28
+
+kaggle==2.2.4
+pytest
